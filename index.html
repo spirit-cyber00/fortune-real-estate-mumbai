@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fortune Real Estate Mumbai | Established High-Trust Property Partners</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700&display=swap');
+        
+        :root {
+            --bg-warm: #F9F7F2;
+            --text-main: #2D3436;
+            --accent-green: #4A6741;
+            --slate-gray: #4A5568;
+            --soft-cream: #FFFDF9;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: var(--bg-warm);
+            color: var(--text-main);
+            overflow-x: hidden;
+        }
+
+        .parallax-bg {
+            will-change: transform;
+        }
+
+        .glass-nav {
+            background: rgba(249, 247, 242, 0.8);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(74, 103, 65, 0.1);
+        }
+
+        .stat-card {
+            background: var(--soft-cream);
+            border: 1px solid rgba(74, 103, 65, 0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .stat-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .revenue-leak-box {
+            background: var(--accent-green);
+            color: white;
+        }
+
+        .section-padding {
+            padding: 100px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 glass-nav py-4">
+        <div class="container mx-auto px-6 flex justify-between items-center">
+            <div class="text-2xl font-bold tracking-tight text-accent-green">FORTUNE.</div>
+            <div class="hidden md:flex space-x-8 font-medium text-slate-gray">
+                <a href="#about" class="hover:text-green-800 transition">About</a>
+                <a href="#listings" class="hover:text-green-800 transition">Listings</a>
+                <a href="#reviews" class="hover:text-green-800 transition">Reviews</a>
+                <a href="tel:+919892602882" class="text-accent-green font-bold">+91 98926 02882</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative h-screen flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <div class="parallax-bg w-full h-full bg-[url('https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&q=80&w=2000')] bg-cover bg-center opacity-20 scale-110"></div>
+        </div>
+        <div class="container mx-auto px-6 z-10 text-center">
+            <h1 class="text-5xl md:text-7xl font-bold mb-6 tracking-tight">Mumbai Real Estate, <br><span class="text-accent-green">Simplified.</span></h1>
+            <p class="text-xl md:text-2xl text-slate-gray max-w-2xl mx-auto mb-10 leading-relaxed">
+                Approachable experts. Transparent closings. We help you navigate the Mumbai market with ease and human-first service.
+            </p>
+            <div class="flex flex-col md:flex-row justify-center gap-4">
+                <a href="#listings" class="bg-accent-green text-white px-10 py-4 rounded-full font-bold hover:bg-opacity-90 transition shadow-lg">View Listings</a>
+                <a href="#reviews" class="bg-white border border-accent-green text-accent-green px-10 py-4 rounded-full font-bold hover:bg-green-50 transition">350+ Trusted Reviews</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Revenue Leak Hook -->
+    <section class="bg-accent-green py-20 text-white overflow-hidden">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/2">
+                    <h2 class="text-4xl font-bold mb-6">Stop the 'Revenue Leak' on your property.</h2>
+                    <p class="text-lg opacity-90 mb-8 leading-relaxed">
+                        High listing fees and hidden brokerage costs are draining your investment. At Fortune, we’ve optimized our process to maximize your returns, ensuring every rupee stays where it belongs: in your pocket.
+                    </p>
+                    <div class="flex items-center gap-4">
+                        <div class="h-1 w-12 bg-white opacity-50"></div>
+                        <span class="font-bold tracking-widest uppercase text-sm">Better Fees. Faster Sales.</span>
+                    </div>
+                </div>
+                <div class="md:w-1/2 bg-white/10 p-8 rounded-2xl backdrop-blur-md border border-white/20">
+                    <div class="text-5xl font-bold mb-2">350+</div>
+                    <div class="text-xl opacity-80 uppercase tracking-widest mb-6">Successful Closings</div>
+                    <div class="space-y-4">
+                        <div class="flex justify-between border-b border-white/10 pb-2">
+                            <span>Traditional Fees</span>
+                            <span class="line-through opacity-50">Excessive</span>
+                        </div>
+                        <div class="flex justify-between font-bold text-xl">
+                            <span>Fortune Model</span>
+                            <span class="text-white">Optimized & Transparent</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Listings / Approach -->
+    <section id="listings" class="section-padding">
+        <div class="container mx-auto px-6">
+            <div class="flex justify-between items-end mb-16">
+                <div>
+                    <h2 class="text-sm font-bold text-accent-green uppercase tracking-widest mb-2">Expert Brokerage</h2>
+                    <p class="text-4xl font-bold">Residential & Commercial Specialist</p>
+                </div>
+                <div class="hidden md:block">
+                    <p class="text-slate-gray max-w-xs text-right">From high-end Lower Parel commercial spaces to approachable suburban family homes.</p>
+                </div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="stat-card p-10 rounded-2xl">
+                    <div class="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center mb-6">
+                        <svg class="w-6 h-6 text-accent-green" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-7h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path></svg>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Commercial</h3>
+                    <p class="text-slate-gray">Prime office spaces and retail hubs in Mumbai's most active business districts.</p>
+                </div>
+                <div class="stat-card p-10 rounded-2xl">
+                    <div class="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center mb-6">
+                        <svg class="w-6 h-6 text-accent-green" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path></svg>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Residential</h3>
+                    <p class="text-slate-gray">Finding the perfect home for families and professionals with a focus on trust and comfort.</p>
+                </div>
+                <div class="stat-card p-10 rounded-2xl">
+                    <div class="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center mb-6">
+                        <svg class="w-6 h-6 text-accent-green" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">High Trust</h3>
+                    <p class="text-slate-gray">350+ verified reviews. We don't just broker deals; we build lasting human relationships.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="bg-white section-padding">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-4xl font-bold mb-4 text-accent-green italic font-serif">"The most helpful agent in Mumbai."</h2>
+            <p class="text-slate-gray mb-12">Join 350+ happy clients who found their fortune with us.</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 text-left">
+                <div class="p-8 border-l-4 border-accent-green bg-bg-warm">
+                    <p class="text-lg italic mb-4">"Fortune Real Estate provided end-to-end solutions for my property transaction in Lower Parel. Extremely knowledgeable and trustworthy."</p>
+                    <p class="font-bold">- Justdial Verified Review</p>
+                </div>
+                <div class="p-8 border-l-4 border-accent-green bg-bg-warm">
+                    <p class="text-lg italic mb-4">"They actually care about your budget and requirements. Unlike other brokers who push anything, Fortune is truly approachable."</p>
+                    <p class="font-bold">- Residential Client</p>
+                </div>
+            </div>
+            
+            <div class="mt-16 inline-flex items-center gap-2 text-accent-green font-bold text-xl">
+                <span>Rated 4.9/5 stars on Justdial</span>
+                <div class="flex">
+                    <span class="text-yellow-400">★</span><span class="text-yellow-400">★</span><span class="text-yellow-400">★</span><span class="text-yellow-400">★</span><span class="text-yellow-400">★</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer / Contact -->
+    <footer class="bg-bg-warm section-padding border-t border-accent-green/10">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-16">
+                <div>
+                    <h2 class="text-3xl font-bold mb-6">Fortune Real Estate Agency</h2>
+                    <p class="text-slate-gray mb-8 max-w-sm">
+                        Established expertise in Mumbai's dynamic market. We prioritize your peace of mind over the transaction.
+                    </p>
+                    <div class="space-y-4">
+                        <div class="flex items-center gap-4">
+                            <span class="text-accent-green font-bold">Address:</span>
+                            <span>Shop No. 10, Maratha CHS, S. B. Pawar Marg, Lower Parel, Mumbai 400013</span>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <span class="text-accent-green font-bold">Call Us:</span>
+                            <a href="tel:+919892602882" class="hover:underline">+91 98926 02882</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-accent-green p-10 rounded-3xl text-white">
+                    <h3 class="text-2xl font-bold mb-4 text-center">Ready to find your property?</h3>
+                    <p class="text-center mb-8 opacity-80">Leave us a message or call directly for a free consultation.</p>
+                    <form class="space-y-4">
+                        <input type="text" placeholder="Your Name" class="w-full bg-white/10 border border-white/20 p-4 rounded-xl placeholder:text-white/50 focus:outline-none focus:border-white">
+                        <input type="tel" placeholder="Phone Number" class="w-full bg-white/10 border border-white/20 p-4 rounded-xl placeholder:text-white/50 focus:outline-none focus:border-white">
+                        <button class="w-full bg-white text-accent-green font-bold py-4 rounded-xl hover:bg-opacity-90 transition">Get Started</button>
+                    </form>
+                </div>
+            </div>
+            <div class="mt-20 pt-8 border-t border-accent-green/10 text-center text-slate-gray text-sm">
+                &copy; 2026 Fortune Real Estate Agency Mumbai. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        gsap.registerPlugin(ScrollTrigger);
+
+        // Parallax Effect
+        gsap.to(".parallax-bg", {
+            y: "20%",
+            ease: "none",
+            scrollTrigger: {
+                trigger: "header",
+                start: "top top",
+                end: "bottom top",
+                scrub: true
+            }
+        });
+
+        // Reveal Animations
+        gsap.utils.toArray('.stat-card').forEach(card => {
+            gsap.from(card, {
+                y: 50,
+                opacity: 0,
+                duration: 1,
+                scrollTrigger: {
+                    trigger: card,
+                    start: "top 90%",
+                }
+            });
+        });
+    </script>
+</body>
+</html>
